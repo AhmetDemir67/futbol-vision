@@ -1,0 +1,5 @@
+# İsteğe bağlı derin öğrenme modülü (src/detection/yolo_detector.py). Klasik sistem bunlarsız çalışır.
+# NVIDIA RTX 50xx (Blackwell) için CUDA 12.8 sürümü:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+#   pip install -r requirements-yolo.txt
+ultralytics>=8.3

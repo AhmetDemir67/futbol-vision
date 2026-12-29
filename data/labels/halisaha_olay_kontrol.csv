@@ -1,0 +1,48 @@
+video,sn,karar,oyun_durdu,kaynak_satir,kullanici_notu
+veri3,34.4,CIKTI,hayir,1,ÇIKTI-DEVAM
+veri2,33.9,KORNER,evet,2,KORNER için kaleci topu veriyor rakibe
+veri2,45.2,CIKTI,hayir,3,ÇIKTI-DEVAM
+veri2,61.0,YOK,,4,saha ortasında faul olmuş
+veri1,2.5,KORNER,evet,5,korner kullanılması için top rakibe verilmiş (çıkış video başlamadan önce olabilir)
+veri1,18.6,YOK,,6,
+veri1,30.1,YOK,,7,
+veri1,67.4,YOK,,8,
+veri1,97.0,AUT,evet,9,
+kamera2,22.7,KORNER,evet,10-11,kaleci kurtarışı
+kamera2,174.4,AUT,evet,12,şut çekti aut
+kamera1,69.5,YOK,,13,oyun devam
+kamera1,78.1,KORNER,evet,14-15,kaleciden kornere gitti; 87.7'de korner kullanıldı
+kamera1,91.6,YOK,,16,
+kamera1,146.1,YOK,,17,oyun sürüyor
+veri1,10.0,KORNER_ATISI,,ek,"10. sn korner kullanıldı (2.5 sn satırındaki kornerin atışı, yeni olay değil)"
+veri1,12.0,CIKTI,hayir,ek,"korner sonrası top çizgiyi geçti, oyun devam (saniye yaklaşık)"
+veri1,39.0,CIKTI,hayir,ek,çizgiyi geçti oyun devam
+veri1,47.0,AUT,evet,ek,şut auta gitti (sol kale)
+veri1,60.0,AUT,evet,ek,sağ kale tarafı aut
+veri1,77.0,CIKTI,hayir,ek,1:17 çıktı oyun devam
+veri1,89.0,CIKTI,hayir,ek,1:29 çıktı oyun devam
+veri1,98.0,CIKTI,hayir,ek,1:38 çıktı oyun devam
+veri1,101.0,AUT,evet,ek,"1:41 aut (97 sn satırındaki AUT ile aynı olay)"
+veri2,9.0,GOL,evet,ek,sağ kaleye şut gol
+veri2,30.0,KORNER,evet,ek,"şut sol kale, kaleci kurtardı korner (33.9 satırıyla aynı olay); 43 sn korner kullanıldı"
+veri2,45.0,CIKTI,hayir,ek,"45 sn çıktı oyun devam (45.2 satırıyla aynı)"
+veri2,58.0,FAUL,evet,ek,"ortada faul, oyun durdu (61 sn satırıyla aynı; çizgi olayı değil)"
+veri3,0.0,AUT_ATISI,evet,ek,"en başta sol kaleden kaleci aut vuruşu (yeniden başlama, video öncesi çıkış; sayılmaz)"
+veri3,9.0,CIKTI,hayir,ek,"çizgiden çıktı, oyun devam"
+veri3,25.0,KURTARIS,hayir,ek,"sol kaleye şut, kaleci kurtardı (çizgi olayı değil)"
+veri3,34.0,CIKTI,hayir,ek,"çizgiyi geçti, oyun devam (34.4 satırıyla aynı)"
+veri3,49.0,CIKTI,hayir,ek,"çizgiyi geçti, oyun devam"
+veri3,56.0,CIKTI,hayir,ek,"çizgiyi geçti, oyun devam"
+kamera1,9.0,KURTARIS,hayir,ek,"kaleci şut kurtardı (çizgi olayı değil)"
+kamera1,17.0,AUT,evet,ek,sağ kale tarafı aut
+kamera1,35.0,KORNER,evet,ek,"şut, kaleci kurtardı korner"
+kamera1,46.0,AUT,evet,ek,şut auta gitti
+kamera1,79.0,KORNER,evet,ek,"1:19 kaleciden kornere (78.1 satırıyla aynı)"
+kamera1,96.0,TAC,evet,ek,"1:36 çizgiden çıktı, ayakla taç (91.6 sistem olayından ayrı: 91.6'da top karşı kenarda, oyunda)"
+kamera1,114.0,TAC,evet,ek,"1:54 çizgiden çıktı, ayakla taç"
+kamera1,139.0,KURTARIS,hayir,ek,"2:19 şut, kaleci kurtardı (çizgi olayı değil)"
+kamera1,190.0,KORNER,evet,ek,"~3:10 şut, kaleci kurtardı korner"
+kamera1,227.0,KORNER_ATISI,,ek,"3:47 korner kullanıldı (3:10 kornerinin atışı)"
+kamera1,235.0,GOL,evet,ek,"kornerden sonra şut gol, videonun son anları (video 239 sn; saniye yaklaşık)"
+kamera2,,NOT,,ek,"kamera2 = kamera1 maçının diğer açısı; baştan sona izlenmedi, tam-video ölçümüne katılmadı"
+kamera2,34.0,GOL,evet,ek,"yakın kalede gol (kullanıcı videoyu izleyerek belirtti)"

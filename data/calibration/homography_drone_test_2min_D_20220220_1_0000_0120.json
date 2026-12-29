@@ -1,0 +1,46 @@
+{
+  "H_image_to_field": [
+    [
+      -0.03576121410164044,
+      -0.00022119927650905743,
+      122.05469719075741
+    ],
+    [
+      0.00018381382640626982,
+      -0.03670544650242409,
+      73.67817136448869
+    ],
+    [
+      1.1366092039866488e-05,
+      -8.608050350326696e-06,
+      1.0005348577390645
+    ]
+  ],
+  "image_size": [
+    3840,
+    2160
+  ],
+  "reprojection_error_m": 0.05530757943012121,
+  "num_inliers": 64,
+  "meta": {
+    "method": "findHomography+RANSAC",
+    "num_points": 65,
+    "outliers": [
+      [
+        0.0,
+        34.0
+      ]
+    ],
+    "video": "test_2min_D_20220220_1_0000_0120.mp4",
+    "frame": 0,
+    "camera": "drone",
+    "ecc_refinement": {
+      "before": 0.5564272163256935,
+      "after": 1.0,
+      "applied": true,
+      "center_shift_m": 0.13214194571696178
+    },
+    "line_alignment": 1.0,
+    "line_alignment_before_ecc": 0.5564272163256935
+  }
+}

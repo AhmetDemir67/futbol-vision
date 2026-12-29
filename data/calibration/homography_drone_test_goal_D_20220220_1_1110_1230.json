@@ -1,0 +1,46 @@
+{
+  "H_image_to_field": [
+    [
+      -0.03566137343661195,
+      0.00012481544352503548,
+      121.28987669809393
+    ],
+    [
+      -0.00010640644310165866,
+      -0.03652504743666307,
+      73.63975124698453
+    ],
+    [
+      1.0922727758813299e-05,
+      -7.30020248587673e-06,
+      1.0007017569038763
+    ]
+  ],
+  "image_size": [
+    3840,
+    2160
+  ],
+  "reprojection_error_m": 0.05530757943012121,
+  "num_inliers": 64,
+  "meta": {
+    "method": "findHomography+RANSAC",
+    "num_points": 65,
+    "outliers": [
+      [
+        0.0,
+        34.0
+      ]
+    ],
+    "video": "test_goal_D_20220220_1_1110_1230.mp4",
+    "frame": 0,
+    "camera": "drone",
+    "ecc_refinement": {
+      "before": 0.6137517305029996,
+      "after": 1.0,
+      "applied": true,
+      "center_shift_m": 0.6125572525941778
+    },
+    "line_alignment": 1.0,
+    "line_alignment_before_ecc": 0.6137517305029996
+  }
+}

@@ -1,0 +1,49 @@
+# --- Videolar ve veri setleri (depoya eklenmez) ---
+archive/
+data/yeni_veri/
+data/cache/
+data/raw_videos/*
+!data/raw_videos/.gitkeep
+data/output/*
+!data/output/.gitkeep
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.m4v
+*.wmv
+*.flv
+*.webm
+*.mpg
+*.mpeg
+
+# --- Yeniden üretilebilen önbellek (arka plan, gürültü, sabitleme) ---
+data/calibration/background_*.png
+data/calibration/noise_*.png
+data/calibration/stab_*.npy
+data/calibration/homography_drone_D_*.json
+
+# --- Derin öğrenme ağırlıkları ve eğitim çıktıları ---
+models/*.pt
+runs/
+data/yolo_dataset/
+
+# --- Yerel notlar ve çıktılar ---
+docs/
+sunum/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- Editör / işletim sistemi ---
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
